@@ -1,0 +1,37 @@
+StepNo.,TestStepName,Test Parameter Value,Instruments,,,,,,,,,,,,
+1,RELAY,0=ON|3=ON,Kinko_PLC,,,,,,,GPT-9803,,,,0,Test 1 p1 R
+2,Set INDUCTANCE,UV,LCR-6002,,,,,,,Kinko_PLC,,,,1,Test 1 p1 Y
+3,Read INDUCTANCE,UV,LCR-6002,,,,,,,LCR-6002,,,,2,Test 1 p1 B
+4,RELAY,0=OFF|3=OFF,Kinko_PLC,,,,,,,,,,,3,Test 1 p2 Y
+5,RELAY,1=ON|4=ON,Kinko_PLC,,,,,,,,,,,4,Test 1 p2 B
+6,Set INDUCTANCE,VW,LCR-6002,,,,,,,,,,,5,Test 2 R
+7,Read INDUCTANCE,VW,LCR-6002,,,,,,,,,,,6,Test 2 Y
+8,RELAY,1=OFF|4=OFF,Kinko_PLC,,,,,,,,,,,7,Test 2 B
+9,RELAY,0=ON|4=ON,Kinko_PLC,,,,,,,,,,,,
+10,Set INDUCTANCE,UW,LCR-6002,,,,,,,,,,,,
+11,Read INDUCTANCE,UW,LCR-6002,,,,,,,Set INDUCTANCE,,UV,,,
+12,RELAY,0=OFF|4=OFF,Kinko_PLC,,,,,,,Set RESISTANCE,,VW,,,
+13,RELAY,0=ON|3=ON,Kinko_PLC,,,,,,,Read INDUCTANCE,,UW,,,
+14,Set RESISTANCE,UV,LCR-6002,,,,,,,Read RESISTANCE,,U,,,
+15,Read RESISTANCE,UV,LCR-6002,,,,,,,RELAY,,V,,,
+16,RELAY,0=OFF|3=OFF,Kinko_PLC,,,,,,,Set IR,,W,,,
+17,RELAY,1=ON|4=ON,Kinko_PLC,,,,,,,Read IR,,,,,
+18,Set RESISTANCE,VW,LCR-6002,,,,,,,,,,,,
+19,Read RESISTANCE,VW,LCR-6002,,,,,,,,,,,,
+20,RELAY,1=OFF|4=OFF,Kinko_PLC,,,,,,,,,,,,
+21,RELAY,0=ON|4=ON,Kinko_PLC,,,,,,,,,,,,
+22,Set RESISTANCE,UW,LCR-6002,,,,,,,,,,,,
+23,Read RESISTANCE,UW,LCR-6002,,,,,,,,,,,,
+24,RELAY,0=OFF|4=OFF,Kinko_PLC,,,,,,,,,,,,
+25,RELAY,5=ON,Kinko_PLC,,,,,,,,,,,,
+26,Set IR,U,GPT-9803,,,,,,,,,,,,
+27,Read IR,U,GPT-9803,,,,,,,,,,,,
+28,RELAY,5=OFF,Kinko_PLC,,,,,,,,,,,,
+29,RELAY,6=ON,Kinko_PLC,,,,,,,,,,,,
+30,Set IR,V,GPT-9803,,,,,,,,,,,,
+31,Read IR,V,GPT-9803,,,,,,,,,,,,
+32,RELAY,6=OFF,Kinko_PLC,,,,,,,,,,,,
+33,RELAY,7=ON,Kinko_PLC,,,,,,,,,,,,
+34,Set IR,W,GPT-9803,,,,,,,,,,,,
+35,Read IR,W,GPT-9803,,,,,,,,,,,,
+36,RELAY,7=OFF,Kinko_PLC,,,,,,,,,,,,
